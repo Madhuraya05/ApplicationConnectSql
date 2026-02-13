@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../EncryptionClient/EncryptionClient.csproj" Id="dd17ee69-c576-48e4-9b55-82e29f559654" />
+  <Project Path="ApplicationConnectSql.csproj" />
+</Solution>

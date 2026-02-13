@@ -1,0 +1,6 @@
+@ApplicationConnectSql_HostAddress = http://localhost:5080
+
+GET {{ApplicationConnectSql_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
